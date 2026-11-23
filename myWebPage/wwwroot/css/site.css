@@ -863,6 +863,20 @@ section {
     display: block;
 }
 
+/* Carousels of white-background charts: same height on every slide,
+   white frame in both themes, and dark controls (carousel-dark) */
+.project-carousel--charts,
+.project-carousel--charts .carousel-item {
+    background-color: #ffffff;
+}
+
+.project-carousel--charts .carousel-inner img {
+    aspect-ratio: 2 / 1;
+    height: auto;
+    object-fit: contain;
+    padding-bottom: 1.75rem; /* room for the indicators */
+}
+
 /* ============================================================
    Certifications — progress bar
    ============================================================ */

@@ -1,0 +1,214 @@
+{
+  "$schema": "https://raw.githubusercontent.com/moliiner/portfolio-ai-assistant/main/schema/portfolio-content.schema.json",
+  "schemaVersion": 1,
+  "profile": {
+    "name": "Javier Moliner",
+    "headline": "Software Engineer (.NET & SQL) transitioning into data analytics",
+    "summary": "Computer engineer with over 2 years of experience as a SQL and .NET developer, designing integration systems between ERP and WMS platforms and resolving 1,000+ production incidents across a large enterprise group. I specialize in process automation using stored procedures, triggers, and internal tools that improve data integrity and operational efficiency. My working toolkit also includes Python, alongside SQL, the two fundamental languages in data science and data analysis, and I've put them to work building my own data automation project: a Python pipeline that integrates external APIs, uses an LLM to evaluate and score information in a structured way, and presents the results in an interactive dashboard. I'm currently expanding into data analytics, completing certifications in Python, Tableau, and Google Analytics, with the goal of transitioning into a data analyst role in the Korean tech industry. I am passionate about technology, data analysis, and digital innovation. I am a collaborative person who works well in a team and keeps an open mind toward continuous learning, not just on a technical level but also in how I cooperate with teams and profiles different from my own. I believe that kind of profile (collaborative, curious, and adaptable) matters just as much as technical knowledge in a data analyst role.",
+    "location": "Seoul, South Korea",
+    "availability": "Available immediately. Currently living in Seoul and open to on-site, remote, or hybrid roles."
+  },
+  "experience": [
+    {
+      "role": "ERP & Database Systems Analyst",
+      "company": "STN Cerámica (STN Group)",
+      "start": "2024-09",
+      "end": "2026-10",
+      "summary": "Built internal .NET tools to manage 2,200+ product formats and 200,000 SKUs, protecting the company's most critical master data with role-based access control and full audit logging. Designed a SQL Server integration layer (triggers + stored procedures) that eliminated manual load-date coordination for ~1,000 daily freight movements between the ERP and WMS.",
+      "highlights": [
+        "Built internal .NET tools to manage 2,200+ product formats and 200,000 SKUs, with role-based access control and full audit logging.",
+        "Designed a SQL Server integration layer (triggers + stored procedures) that eliminated manual load-date coordination for ~1,000 daily freight movements between the ERP and WMS.",
+        "Resolved 1,000+ SQL Server and Microsoft Dynamics 365 production incidents in 10 months through agile triage.",
+        "Secured document storage by migrating to AWS Wasabi with SHA-256 hashing.",
+        "Recurring report generation with SQL Server Management Studio and Crystal Reports.",
+        "Received a letter of recommendation from STN Cerámica, available on the Experience page of this portfolio."
+      ],
+      "stack": [
+        "C#",
+        ".NET",
+        "VB.NET",
+        "SQL Server",
+        "T-SQL",
+        "Microsoft Dynamics 365",
+        "Crystal Reports",
+        "AWS S3 / Wasabi",
+        "Active Directory"
+      ]
+    },
+    {
+      "role": "Java / React.js Developer (University Internship)",
+      "company": "PaynoPain Solutions S.L. (Fintech)",
+      "start": "2024-02",
+      "end": "2024-07",
+      "summary": "University internship at a fintech company.",
+      "highlights": [
+        "Implemented Single Sign-On authentication across a fintech microservices architecture using Java and AWS Cognito.",
+        "Shipped front-end features consuming REST APIs as part of a 4-person Agile/Scrum team, using Git/GitHub in Linux/Unix environments."
+      ],
+      "stack": ["Java", "React.js", "AWS Cognito", "REST APIs", "Git/GitHub", "Linux/Unix", "Agile/Scrum"]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Degree in Computer Engineering",
+      "institution": "Universitat Jaume I (Castellón, Spain)",
+      "start": "2019",
+      "end": "2024",
+      "summary": "Four-year Computer Engineering degree, where I built the strong technical and analytical foundation I still rely on today. I also spent 4 years on the university rugby team, where I learned the value of effort and teamwork."
+    },
+    {
+      "degree": "Computer Science (academic exchange)",
+      "institution": "Sejong University (Seoul, South Korea)",
+      "start": "2023-08",
+      "end": "2023-12",
+      "summary": "Exchange student in Seoul. The experience broadened my international outlook, immersed me in a different academic and professional culture, taught me to take on more responsibilities and to adapt quickly to new environments."
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Google Advanced Data Analytics Professional Certificate (7/7 courses completed)",
+      "issuer": "Google (Coursera)",
+      "date": "2026-09",
+      "url": "https://www.credly.com/badges/387df9a3-bbc3-4043-b94a-da65cce660b5/linked_in_profile"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AI-Powered Job Search Automation (job_tracker_korea)",
+      "description": "Python pipeline that integrates external APIs, uses an LLM to evaluate and score information in a structured way, stores historical results, and presents them in an interactive dashboard with automatic notifications.",
+      "stack": ["Python", "REST APIs", "LLM Integration", "Streamlit", "Data Pipelines", "Telegram Bot API"],
+      "role": "Personal project.",
+      "links": [{ "label": "Source code", "url": "https://github.com/moliiner/job_tracker_korea" }]
+    },
+    {
+      "name": "Seoul Rental Price Analysis & Modeling",
+      "description": "End-to-end data science project on 387,000+ Seoul rental contracts (2022–2025) that models Jeonse and Wolse prices separately, comparing 40+ models under a strict temporal split, with a quality-adjusted price index, conformal prediction intervals, and a Streamlit app.",
+      "stack": [
+        "Python",
+        "scikit-learn",
+        "Jupyter",
+        "Machine Learning",
+        "Time Series (ARIMA / ETS)",
+        "Conformal Prediction",
+        "Streamlit",
+        "pytest"
+      ],
+      "role": "Personal project.",
+      "links": [{ "label": "Source code", "url": "https://github.com/moliiner/rent_analysis_seoul" }]
+    },
+    {
+      "name": "Seoul Air Quality Analysis 2015–2025",
+      "description": "End-to-end analysis of ten years of hourly air-quality readings from Seoul's 25 monitoring stations: weather-normalised trends, population-weighted exposure, a 1–3 day PM2.5 forecast 40% more accurate than persistence, and a 2026–2028 outlook, presented in a Streamlit dashboard.",
+      "stack": ["Python", "pandas", "NumPy", "scikit-learn", "statsmodels", "Matplotlib", "Forecasting", "Streamlit"],
+      "role": "Personal project.",
+      "links": [{ "label": "Source code", "url": "https://github.com/moliiner/air_pollution_analysis_seoul" }]
+    },
+    {
+      "name": "Product Format Management Tool",
+      "description": "Internal .NET application with role-based access control that securely manages the critical master data of 2,200+ product formats and 200,000 SKUs, with full change auditing and Active Directory integration for per-format image management.",
+      "stack": ["C#", ".NET", "SQL Server", "Active Directory", "Role-Based Access Control"],
+      "role": "Built at work, at STN Cerámica."
+    },
+    {
+      "name": "ERP–WMS Load-Date Synchronization System",
+      "description": "SQL Server integration layer (triggers + stored procedures) that syncs load-date changes in real time between an external carrier app and the ERP, removing manual coordination for ~1,000 daily goods movements, with automatic alerts on discrepancies.",
+      "stack": ["SQL Server", "T-SQL", "Triggers", "Stored Procedures"],
+      "role": "Built at work, at STN Cerámica."
+    },
+    {
+      "name": "Automated Report Upload to AWS Wasabi",
+      "description": "VB.NET application integrated with SQL Server and AWS Wasabi (S3) that automates the periodic detection, upload, and status tracking of PDF reports, with error handling, retries, and forced manual execution.",
+      "stack": ["VB.NET", "SQL Server", "AWS S3 / Wasabi", "Async/Await", "CancellationToken"],
+      "role": "Built at work, at STN Cerámica."
+    },
+    {
+      "name": "Regulatory Document Automation — DeCA Compliance",
+      "description": "VB.NET / .NET Framework console application that automates the generation and publication of regulatory DeCA delivery notes, detecting pending items in SQL Server, generating PDFs with Crystal Reports, uploading them automatically to AWS Wasabi S3, and applying retry logic with status tracking.",
+      "stack": ["VB.NET", ".NET Framework", "SQL Server", "Crystal Reports", "AWS S3 / Wasabi", "AWS SDK for .NET"],
+      "role": "Built at work, at STN Cerámica."
+    }
+  ],
+  "skills": [
+    { "category": "Programming languages", "items": ["Python", "SQL", "T-SQL", "C#", "VB.NET", "Java"] },
+    {
+      "category": "Data analysis & machine learning",
+      "items": [
+        "pandas",
+        "NumPy",
+        "scikit-learn",
+        "statsmodels",
+        "Matplotlib",
+        "Jupyter",
+        "Machine Learning",
+        "Time Series (ARIMA / ETS)",
+        "Forecasting",
+        "Conformal Prediction",
+        "Data Cleaning",
+        "Streamlit",
+        "Data Pipelines",
+        "LLM Integration"
+      ]
+    },
+    {
+      "category": "Databases, ERP & reporting",
+      "items": ["SQL Server", "Stored Procedures", "Triggers", "SQL Server Management Studio", "Microsoft Dynamics 365", "Crystal Reports"]
+    },
+    {
+      "category": "Software development",
+      "items": [".NET", ".NET Framework", "React.js", "REST APIs", "Role-Based Access Control", "pytest", "Git/GitHub", "Linux/Unix"]
+    },
+    {
+      "category": "Cloud & integrations",
+      "items": ["AWS", "AWS Cognito", "AWS S3 / Wasabi", "AWS SDK for .NET", "Active Directory", "Telegram Bot API"]
+    },
+    {
+      "category": "Soft skills",
+      "items": [
+        "Problem solving",
+        "Logical thinking",
+        "Task organization",
+        "Incident triage & root-cause analysis",
+        "Teamwork",
+        "Continuous learning",
+        "Agile/Scrum"
+      ]
+    }
+  ],
+  "languages": [
+    { "language": "Spanish", "level": "Native" },
+    { "language": "English", "level": "Full professional proficiency" },
+    { "language": "Korean", "level": "Conversational" }
+  ],
+  "contact": {
+    "email": "jamolnav@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/javier-moliner-navarro-2741a325a/",
+    "github": "https://github.com/moliiner",
+    "other": [{ "label": "Instagram", "url": "https://www.instagram.com/moliiner_/" }]
+  },
+  "faqs": [
+    {
+      "question": "What kind of role are you looking for?",
+      "answer": "I'm transitioning from software engineering (.NET and SQL) into data analytics, with the goal of working as a data analyst in the Korean tech industry. I live in Seoul, I'm available immediately, and I'm open to on-site, remote, or hybrid work. I'm completing certifications in Python, Tableau, and Google Analytics, and I have already completed the Google Advanced Data Analytics Professional Certificate."
+    },
+    {
+      "question": "What are you working on next?",
+      "answer": "New data-oriented projects, such as analytics dashboards and machine learning models, are taking shape and will be added to this portfolio as they come together."
+    },
+    {
+      "question": "When did you build your projects?",
+      "answer": "The dates and full commit history of my personal projects (job_tracker_korea, rent_analysis_seoul and air_pollution_analysis_seoul) are visible on my GitHub: https://github.com/moliiner. The work projects were built at STN Cerámica between September 2024 and October 2026."
+    },
+    {
+      "question": "Do you have a driving license?",
+      "answer": "Yes, I have a car driving license."
+    },
+    {
+      "question": "Do you have references?",
+      "answer": "Yes. STN Cerámica wrote me a letter of recommendation, which you can download from the Experience page of this portfolio."
+    },
+    {
+      "question": "What do you enjoy outside of work?",
+      "answer": "I enjoy exploring Asian culture, discovering new perspectives through cinema, and playing sport to stay healthy both mentally and physically. I played on my university's rugby team for 4 years."
+    }
+  ]
+}

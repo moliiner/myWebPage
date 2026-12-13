@@ -140,6 +140,15 @@
     <script src="~/js/site.js" asp-append-version="true"></script>
     <script src="~/js/i18n.js" asp-append-version="true"></script>
 
+    @* AI portfolio assistant (github.com/moliiner/portfolio-ai-assistant), deployed on Vercel. *@
+    <script id="portfolio-assistant" src="https://portfolio-ai-assistant-pied.vercel.app/chatbot.js"
+            data-site-id="javier-moliner" data-lang="auto" defer></script>
+    <script>
+        // Match the site's own light/dark toggle instead of the OS setting.
+        document.getElementById('portfolio-assistant').dataset.theme =
+            localStorage.getItem('theme') === 'dark' ? 'dark' : 'light';
+    </script>
+
     @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>

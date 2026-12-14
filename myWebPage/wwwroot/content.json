@@ -3,65 +3,69 @@
   "schemaVersion": 1,
   "profile": {
     "name": "Javier Moliner",
-    "headline": "Software Engineer (.NET & SQL) transitioning into data analytics",
-    "summary": "Computer engineer with over 2 years of experience as a SQL and .NET developer, designing integration systems between ERP and WMS platforms and resolving 1,000+ production incidents across a large enterprise group. I specialize in process automation using stored procedures, triggers, and internal tools that improve data integrity and operational efficiency. My working toolkit also includes Python, alongside SQL, the two fundamental languages in data science and data analysis, and I've put them to work building my own data automation project: a Python pipeline that integrates external APIs, uses an LLM to evaluate and score information in a structured way, and presents the results in an interactive dashboard. I'm currently expanding into data analytics, completing certifications in Python, Tableau, and Google Analytics, with the goal of transitioning into a data analyst role in the Korean tech industry. I am passionate about technology, data analysis, and digital innovation. I am a collaborative person who works well in a team and keeps an open mind toward continuous learning, not just on a technical level but also in how I cooperate with teams and profiles different from my own. I believe that kind of profile (collaborative, curious, and adaptable) matters just as much as technical knowledge in a data analyst role.",
+    "headline": "Backend Developer · Data Engineer · Data Analyst (.NET, SQL Server, Python, TypeScript)",
+    "summary": "Computer engineer based in Seoul with 2+ years of production experience building services, integrations and internal tools for a manufacturing ERP/WMS environment with 200,000+ SKUs and ~1,000 freight movements a day, plus a fintech internship on a Java microservices platform. I work across SQL Server, .NET, Python and TypeScript, and I design for reliability and security: async processing, retries, audit logging, role-based access control and automated tests in CI. I also build SQL pipelines, validation rules and recurring reports, and take messy operational data to validated, decision-ready dashboards that I can explain to non-technical teams. Outside work I build my own projects on Korean public data, from forecasting pipelines to the AI assistant that answers questions on this portfolio. I am looking for backend developer, data engineer or data analyst roles in Seoul. I am passionate about technology and data, collaborative, and always learning; I believe being collaborative, curious and adaptable matters as much as technical knowledge.",
     "location": "Seoul, South Korea",
-    "availability": "Available immediately. Currently living in Seoul and open to on-site, remote, or hybrid roles."
+    "availability": "Available immediately. E-7-1 visa eligible (B.Sc. Computer Engineering + 2 years of professional experience). Currently living in Seoul and open to on-site, remote, or hybrid roles."
   },
   "experience": [
     {
       "role": "ERP & Database Systems Analyst",
       "company": "STN Cerámica (STN Group)",
+      "location": "Spain",
       "start": "2024-09",
       "end": "2026-10",
-      "summary": "Built internal .NET tools to manage 2,200+ product formats and 200,000 SKUs, protecting the company's most critical master data with role-based access control and full audit logging. Designed a SQL Server integration layer (triggers + stored procedures) that eliminated manual load-date coordination for ~1,000 daily freight movements between the ERP and WMS.",
+      "summary": "Built services, integrations, internal tools and reports for a manufacturing ERP/WMS environment (Microsoft Dynamics 365 ERP, Manhattan SCALE WMS) handling 200,000+ SKUs.",
       "highlights": [
-        "Built internal .NET tools to manage 2,200+ product formats and 200,000 SKUs, with role-based access control and full audit logging.",
-        "Designed a SQL Server integration layer (triggers + stored procedures) that eliminated manual load-date coordination for ~1,000 daily freight movements between the ERP and WMS.",
-        "Resolved 1,000+ SQL Server and Microsoft Dynamics 365 production incidents in 10 months through agile triage.",
-        "Secured document storage by migrating to AWS Wasabi with SHA-256 hashing.",
-        "Recurring report generation with SQL Server Management Studio and Crystal Reports.",
+        "Built a .NET + SQL Server master-data application shared by the ERP and WMS that replaced record-by-record edits with bulk updates across 200,000+ SKUs and 2,200 product formats, cutting manual update errors; secured with RBAC, a full audit log and Active Directory-integrated image storage.",
+        "Synced ~1,000 daily freight movements in real time between a driver mobile app and the ERP with SQL Server triggers and stored procedures, with automatic alerts on data discrepancies.",
+        "Developed a VB.NET background (event-driven ingestion) service that detects each new dispatch PDF, uploads it via the S3 API to S3-compatible storage and logs each upload in SQL Server, using async/await, CancellationToken and error-specific retries.",
+        "Shipped an unattended batch application for regulatory (DeCA) delivery notes: SQL status workflow, PDFs validated before release, upload via the AWS SDK, SHA-256-hashed file names and automatic recovery, achieving 100% delivery.",
+        "Produced recurring operational reports for logistics, production and management with SQL Server and Crystal Reports.",
         "Received a letter of recommendation from STN Cerámica, available on the Experience page of this portfolio."
       ],
       "stack": [
-        "C#",
         ".NET",
+        ".NET Framework",
         "VB.NET",
         "SQL Server",
         "T-SQL",
         "Microsoft Dynamics 365",
+        "Manhattan SCALE WMS",
         "Crystal Reports",
-        "AWS S3 / Wasabi",
+        "S3 API / Wasabi",
+        "AWS SDK for .NET",
         "Active Directory"
       ]
     },
     {
-      "role": "Java / React.js Developer (University Internship)",
+      "role": "Software Developer Intern (Java / React.js)",
       "company": "PaynoPain Solutions S.L. (Fintech)",
+      "location": "Spain",
       "start": "2024-02",
-      "end": "2024-07",
-      "summary": "University internship at a fintech company.",
+      "end": "2024-06",
+      "summary": "Internship on a fintech microservices platform.",
       "highlights": [
-        "Implemented Single Sign-On authentication across a fintech microservices architecture using Java and AWS Cognito.",
-        "Shipped front-end features consuming REST APIs as part of a 4-person Agile/Scrum team, using Git/GitHub in Linux/Unix environments."
+        "Implemented single sign-on (SSO) with Java and AWS Cognito on a fintech microservices platform.",
+        "Delivered REST API and React.js features in a 4-person Agile/Scrum team, using Git/GitHub in Linux/Unix environments."
       ],
-      "stack": ["Java", "React.js", "AWS Cognito", "REST APIs", "Git/GitHub", "Linux/Unix", "Agile/Scrum"]
+      "stack": ["Java", "React.js", "AWS Cognito", "REST APIs", "Microservices", "Git/GitHub", "Linux/Unix", "Agile/Scrum"]
     }
   ],
   "education": [
     {
-      "degree": "Degree in Computer Engineering",
+      "degree": "B.Sc. in Computer Engineering",
       "institution": "Universitat Jaume I (Castellón, Spain)",
       "start": "2019",
       "end": "2024",
       "summary": "Four-year Computer Engineering degree, where I built the strong technical and analytical foundation I still rely on today. I also spent 4 years on the university rugby team, where I learned the value of effort and teamwork."
     },
     {
-      "degree": "Computer Science (academic exchange)",
+      "degree": "Computer Science (one-semester academic exchange)",
       "institution": "Sejong University (Seoul, South Korea)",
       "start": "2023-08",
       "end": "2023-12",
-      "summary": "Exchange student in Seoul. The experience broadened my international outlook, immersed me in a different academic and professional culture, taught me to take on more responsibilities and to adapt quickly to new environments."
+      "summary": "One-semester exchange in Seoul. The experience broadened my international outlook, immersed me in a different academic and professional culture, taught me to take on more responsibilities and to adapt quickly to new environments."
     }
   ],
   "certifications": [
@@ -70,19 +74,22 @@
       "issuer": "Google (Coursera)",
       "date": "2026-09",
       "url": "https://www.credly.com/badges/387df9a3-bbc3-4043-b94a-da65cce660b5/linked_in_profile"
+    },
+    {
+      "name": "Award: Entrepreneurial Talent Award",
+      "issuer": "RacoonGo!"
     }
   ],
   "projects": [
     {
-      "name": "AI Portfolio Assistant (portfolio-ai-assistant)",
-      "description": "Embeddable AI chatbot for portfolio websites, built with TypeScript and the Claude API. It answers visitors' questions about the owner's experience, projects and skills using only the portfolio's own content, in English, Spanish or Korean, with streamed replies (median time to first token about 0.5 s). It is the assistant running on this very website.",
-      "stack": ["TypeScript", "Node.js", "Claude API", "Vercel", "Vite", "Vitest", "Zod", "Server-Sent Events", "Shadow DOM", "Upstash Redis"],
+      "name": "Portfolio AI Assistant (portfolio-ai-assistant)",
+      "description": "Embeddable AI chatbot for portfolio websites (one script tag, ~10 KB gzip, Shadow DOM), built with TypeScript and the Claude API. It answers visitors only from the portfolio's own content, in English, Spanish and Korean, streaming over SSE with a ~0.5 s median time to first token. It is the assistant running on this very website.",
+      "stack": ["TypeScript", "Node.js", "Claude API", "SSE", "Vercel", "Vite", "Vitest", "Zod", "Shadow DOM", "Upstash Redis"],
       "role": "Personal project: design, development and deployment.",
       "highlights": [
-        "Dependency-free widget of about 10 KB gzip, isolated in a Shadow DOM so it cannot break the host page's styles.",
-        "Serverless backend on Vercel with per-site CORS, rate limiting and prompt caching to keep costs low.",
-        "The whole portfolio fits in the model's context (no RAG), which makes 'I don't know' answers reliable instead of inventing facts.",
-        "200+ unit tests and an evaluation suite that checks accuracy, language and refusal of off-topic or prompt-injection questions."
+        "Multi-site backend on Vercel with a CORS allow-list, per-IP rate limiting (Upstash Redis), prompt-injection hardening and prompt caching (~$0.10 per 1,000 messages).",
+        "212 Vitest tests and a 22-case eval suite (22/22 passed) running in CI, plus cost tracking.",
+        "The whole portfolio fits in the model's context (no RAG), which makes 'I don't know' answers reliable instead of inventing facts."
       ],
       "links": [
         { "label": "Source code", "url": "https://github.com/moliiner/portfolio-ai-assistant" },
@@ -90,121 +97,143 @@
       ]
     },
     {
-      "name": "AI-Powered Job Search Automation (job_tracker_korea)",
-      "description": "Python pipeline that integrates external APIs, uses an LLM to evaluate and score information in a structured way, stores historical results, and presents them in an interactive dashboard with automatic notifications.",
-      "stack": ["Python", "REST APIs", "LLM Integration", "Streamlit", "Data Pipelines", "Telegram Bot API"],
+      "name": "AI Job Tracker — South Korea (job_tracker_korea)",
+      "description": "Daily pipeline that pulls Korean tech job listings from 2 official job APIs, orchestrates an LLM and Telegram, and turns listings into reproducible LLM match scores and a hiring-trends dashboard.",
+      "stack": ["Python", "LLM API", "SQL", "Streamlit", "GitHub Actions", "REST APIs", "Telegram Bot API"],
       "role": "Personal project.",
+      "highlights": [
+        "Processes only new listings (incremental processing) to cut cost.",
+        "Deterministic scoring engine that makes the LLM output reproducible.",
+        "Scheduled daily with GitHub Actions; results stored historically and sent as Telegram notifications."
+      ],
       "links": [{ "label": "Source code", "url": "https://github.com/moliiner/job_tracker_korea" }]
     },
     {
-      "name": "Seoul Rental Price Analysis & Modeling",
-      "description": "End-to-end data science project on 387,000+ Seoul rental contracts (2022–2025) that models Jeonse and Wolse prices separately, comparing 40+ models under a strict temporal split, with a quality-adjusted price index, conformal prediction intervals, and a Streamlit app.",
-      "stack": [
-        "Python",
-        "scikit-learn",
-        "Jupyter",
-        "Machine Learning",
-        "Time Series (ARIMA / ETS)",
-        "Conformal Prediction",
-        "Streamlit",
-        "pytest"
-      ],
+      "name": "Seoul Rental Market Analysis & Price Index / Rental Price Modelling (rent_analysis_seoul)",
+      "description": "End-to-end analysis and ML modelling of 387,326 Seoul rental contracts (2022–2025), modelling Jeonse and Wolse prices separately, with a quality-adjusted price index, conformal prediction intervals and a Streamlit app.",
+      "stack": ["Python", "pandas", "scikit-learn", "statsmodels", "pytest", "GitHub Actions", "Streamlit", "Time Series (ARIMA / ETS)", "Conformal Prediction"],
       "role": "Personal project.",
+      "highlights": [
+        "Cleaned and analyzed 387,326 contracts, documenting every dropped row (96.8% retained).",
+        "Compared 42 models on a leakage-safe temporal split: Jeonse error from 27.3% to 14.1% WAPE.",
+        "Quality-adjusted price index: +42.6% raw vs. +4.0% adjusted.",
+        "Structured as a 21-module Python package with a 198-test pytest suite enforcing data-leakage rules, and CI."
+      ],
       "links": [{ "label": "Source code", "url": "https://github.com/moliiner/rent_analysis_seoul" }]
     },
     {
-      "name": "Seoul Air Quality Analysis 2015–2025",
-      "description": "End-to-end analysis of ten years of hourly air-quality readings from Seoul's 25 monitoring stations: weather-normalised trends, population-weighted exposure, a 1–3 day PM2.5 forecast 40% more accurate than persistence, and a 2026–2028 outlook, presented in a Streamlit dashboard.",
-      "stack": ["Python", "pandas", "NumPy", "scikit-learn", "statsmodels", "Matplotlib", "Forecasting", "Streamlit"],
+      "name": "Seoul Air Quality Analysis & Forecast (2015–2025) (air_pollution_analysis_seoul)",
+      "description": "Reproducible pipeline and analysis over 11 years of hourly Seoul Open Data (25 stations, 6 pollutants), with a 1–3 day PM2.5 forecast and a Streamlit dashboard.",
+      "stack": ["Python", "pandas", "NumPy", "scikit-learn", "statsmodels", "Matplotlib", "Streamlit", "pytest", "CI"],
       "role": "Personal project.",
+      "highlights": [
+        "Validated against official AirKorea statistics: 86.4% of 66 station-year means matched exactly.",
+        "Measured a −3.53%/year PM2.5 trend (95% CI −4.54% to −2.52%), with weather-normalised trends and population-weighted exposure.",
+        "1–3 day PM2.5 forecast (gradient boosting, conformal intervals) that cuts error by 40% vs. persistence, plus a 2026–2028 outlook.",
+        "CI checks every published figure."
+      ],
       "links": [{ "label": "Source code", "url": "https://github.com/moliiner/air_pollution_analysis_seoul" }]
     },
     {
-      "name": "Product Format Management Tool",
-      "description": "Internal .NET application with role-based access control that securely manages the critical master data of 2,200+ product formats and 200,000 SKUs, with full change auditing and Active Directory integration for per-format image management.",
-      "stack": ["C#", ".NET", "SQL Server", "Active Directory", "Role-Based Access Control"],
+      "name": "Product Format Management Tool (master-data application)",
+      "description": "Internal .NET + SQL Server master-data application shared by the ERP and WMS. It replaced record-by-record edits with bulk updates across 200,000+ SKUs and 2,200 product formats, cutting manual update errors, with role-based access control, a full audit log and Active Directory-integrated image storage.",
+      "stack": ["VB.NET", ".NET", "SQL Server", "Active Directory", "Role-Based Access Control"],
       "role": "Built at work, at STN Cerámica."
     },
     {
       "name": "ERP–WMS Load-Date Synchronization System",
-      "description": "SQL Server integration layer (triggers + stored procedures) that syncs load-date changes in real time between an external carrier app and the ERP, removing manual coordination for ~1,000 daily goods movements, with automatic alerts on discrepancies.",
+      "description": "SQL Server integration layer (triggers + stored procedures) that syncs load-date changes in real time between a driver mobile app and the ERP for ~1,000 daily freight movements, removing manual coordination, with automatic alerts on data discrepancies.",
       "stack": ["SQL Server", "T-SQL", "Triggers", "Stored Procedures"],
       "role": "Built at work, at STN Cerámica."
     },
     {
-      "name": "Automated Report Upload to AWS Wasabi",
-      "description": "VB.NET application integrated with SQL Server and AWS Wasabi (S3) that automates the periodic detection, upload, and status tracking of PDF reports, with error handling, retries, and forced manual execution.",
-      "stack": ["VB.NET", "SQL Server", "AWS S3 / Wasabi", "Async/Await", "CancellationToken"],
+      "name": "Automated PDF Upload Service (S3-compatible storage)",
+      "description": "VB.NET background service that detects each new dispatch PDF, uploads it via the S3 API to Wasabi (S3-compatible storage) and logs every upload in SQL Server, using async/await, CancellationToken and error-specific retries, with forced manual execution.",
+      "stack": ["VB.NET", "SQL Server", "S3 API / Wasabi", "Async/Await", "CancellationToken"],
       "role": "Built at work, at STN Cerámica."
     },
     {
       "name": "Regulatory Document Automation — DeCA Compliance",
-      "description": "VB.NET / .NET Framework console application that automates the generation and publication of regulatory DeCA delivery notes, detecting pending items in SQL Server, generating PDFs with Crystal Reports, uploading them automatically to AWS Wasabi S3, and applying retry logic with status tracking.",
-      "stack": ["VB.NET", ".NET Framework", "SQL Server", "Crystal Reports", "AWS S3 / Wasabi", "AWS SDK for .NET"],
+      "description": "Unattended VB.NET / .NET Framework batch application for regulatory DeCA delivery notes: SQL status workflow, PDFs generated with Crystal Reports and validated before release, upload via the AWS SDK with SHA-256-hashed file names, and automatic recovery, achieving 100% delivery.",
+      "stack": ["VB.NET", ".NET Framework", "SQL Server", "Crystal Reports", "S3 API / Wasabi", "AWS SDK for .NET"],
       "role": "Built at work, at STN Cerámica."
     }
   ],
   "skills": [
-    { "category": "Programming languages", "items": ["Python", "SQL", "T-SQL", "C#", "VB.NET", "Java", "TypeScript"] },
+    { "category": "Languages", "items": ["Python", "SQL (T-SQL)", "TypeScript / JavaScript", "Java", "VB.NET"] },
     {
-      "category": "Data analysis & machine learning",
+      "category": "Backend",
+      "items": ["Node.js", ".NET", ".NET Framework", "ASP.NET MVC", "REST APIs", "SSE", "Microservices", "async/await", "SQL Server"]
+    },
+    { "category": "Frontend", "items": ["React.js", "Streamlit"] },
+    {
+      "category": "Data & ML",
       "items": [
+        "ETL pipelines",
+        "Data cleaning & validation",
+        "Data modelling",
+        "Master-data management",
         "pandas",
         "NumPy",
         "scikit-learn",
         "statsmodels",
-        "Matplotlib",
-        "Jupyter",
-        "Machine Learning",
-        "Time Series (ARIMA / ETS)",
-        "Forecasting",
+        "SciPy",
+        "Regression",
+        "Time-series forecasting",
+        "Clustering",
         "Conformal Prediction",
-        "Data Cleaning",
-        "Streamlit",
-        "Data Pipelines",
-        "LLM Integration"
+        "LLM APIs"
       ]
     },
     {
-      "category": "Databases, ERP & reporting",
-      "items": ["SQL Server", "Stored Procedures", "Triggers", "SQL Server Management Studio", "Microsoft Dynamics 365", "Crystal Reports"]
+      "category": "Databases",
+      "items": ["SQL Server", "Stored procedures", "Triggers", "Views", "SQL Server Management Studio"]
     },
     {
-      "category": "Software development",
-      "items": [".NET", ".NET Framework", "React.js", "REST APIs", "Role-Based Access Control", "pytest", "Git/GitHub", "Linux/Unix"]
+      "category": "BI & Reporting",
+      "items": ["Streamlit", "Excel", "Crystal Reports", "Matplotlib", "seaborn", "KPI reporting"]
     },
     {
-      "category": "Cloud & integrations",
-      "items": ["AWS", "AWS Cognito", "AWS S3 / Wasabi", "AWS SDK for .NET", "Active Directory", "Telegram Bot API", "Claude API", "Vercel"]
+      "category": "Cloud & DevOps",
+      "items": ["AWS (Cognito, SDK for .NET)", "Vercel", "Redis", "Git", "GitHub Actions CI/CD", "pytest", "Vitest", "Linux"]
+    },
+    {
+      "category": "Business systems",
+      "items": ["Microsoft Dynamics 365 ERP", "Manhattan SCALE WMS"]
+    },
+    {
+      "category": "Security & practices",
+      "items": ["SSO", "RBAC", "Audit logging", "Active Directory", "Agile / Scrum", "Root-cause analysis"]
     },
     {
       "category": "Soft skills",
-      "items": [
-        "Problem solving",
-        "Logical thinking",
-        "Task organization",
-        "Incident triage & root-cause analysis",
-        "Teamwork",
-        "Continuous learning",
-        "Agile/Scrum"
-      ]
+      "items": ["Problem solving", "Logical thinking", "Task organization", "Teamwork", "Continuous learning", "Explaining results to non-technical teams"]
     }
   ],
   "languages": [
     { "language": "Spanish", "level": "Native" },
     { "language": "English", "level": "Full professional proficiency" },
-    { "language": "Korean", "level": "Conversational" }
+    { "language": "Korean", "level": "Basic conversational (studying for TOPIK)" }
   ],
   "contact": {
     "email": "jamolnav@gmail.com",
-    "linkedin": "https://www.linkedin.com/in/javier-moliner-navarro-2741a325a/",
+    "website": "https://www.jmoliner-developer.es",
+    "linkedin": "https://www.linkedin.com/in/javier-moliner-navarro",
     "github": "https://github.com/moliiner",
     "other": [{ "label": "Instagram", "url": "https://www.instagram.com/moliiner_/" }]
   },
   "faqs": [
     {
       "question": "What kind of role are you looking for?",
-      "answer": "I'm transitioning from software engineering (.NET and SQL) into data analytics, with the goal of working as a data analyst in the Korean tech industry. I live in Seoul, I'm available immediately, and I'm open to on-site, remote, or hybrid work. I'm completing certifications in Python, Tableau, and Google Analytics, and I have already completed the Google Advanced Data Analytics Professional Certificate."
+      "answer": "Backend developer, data engineer or data analyst roles in Seoul. I live in Seoul, I'm available immediately, I'm E-7-1 visa eligible, and I'm open to on-site, remote, or hybrid work."
+    },
+    {
+      "question": "Do you need visa sponsorship to work in Korea?",
+      "answer": "I'm E-7-1 visa eligible, thanks to my B.Sc. in Computer Engineering plus 2 years of professional experience. For details on the process, please contact me by email."
+    },
+    {
+      "question": "Can I get your phone number?",
+      "answer": "Please contact me by email at jamolnav@gmail.com or through LinkedIn; I reply quickly."
     },
     {
       "question": "What are you working on next?",

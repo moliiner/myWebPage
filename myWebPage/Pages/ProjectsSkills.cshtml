@@ -19,9 +19,7 @@
                         <h4 class="fw-bold mb-0" data-i18n="projects.project8.title">AI Portfolio Assistant</h4>
                         <span class="status-badge status-badge--personal mb-0"><i class="bi bi-person"></i><span data-i18n="projects.origin.personal">Personal Project</span></span>
                     </div>
-                    <p class="text-muted mb-3" data-i18n="projects.project8.description">
-                        Embeddable AI chatbot for portfolio websites, built with TypeScript and the Claude API. It answers visitors' questions about the owner's experience, projects and skills using only the portfolio's own content, in English, Spanish or Korean, with streamed replies (about 0.5 s to the first word). Dependency-free ~10 KB Shadow DOM widget, serverless backend on Vercel with per-site CORS and rate limiting, 200+ unit tests and an evaluation suite. It's live on this site: try the chat button in the bottom-right corner.
-                    </p>
+                    <p class="text-muted mb-3" data-i18n="projects.project8.description">Embeddable AI chatbot for portfolio websites, added with one script tag (~10 KB gzip, Shadow DOM) and built with TypeScript and the Claude API. It answers visitors only from the portfolio's own content, in English, Spanish and Korean, streaming over SSE with a ~0.5 s median time to first token. Multi-site backend on Vercel with a CORS allow-list, per-IP rate limiting (Upstash Redis), prompt-injection hardening and prompt caching (~$0.10 per 1,000 messages); 212 tests and a 22-case eval suite (22/22) in CI. It's live on this site: try the chat button in the bottom-right corner.</p>
                     <div class="tech-pills">
                         <span class="tech-pill"><i class="devicon-typescript-plain"></i> TypeScript</span>
                         <span class="tech-pill"><i class="devicon-nodejs-plain"></i> Node.js</span>
@@ -32,6 +30,7 @@
                         <span class="tech-pill">Vitest</span>
                         <span class="tech-pill">Zod</span>
                         <span class="tech-pill">SSE Streaming</span>
+                        <span class="tech-pill"><i class="devicon-redis-plain"></i> Redis</span>
                     </div>
                     <a href="https://github.com/moliiner/portfolio-ai-assistant" class="btn btn-outline-primary btn-sm mt-3" target="_blank" rel="noopener noreferrer" data-i18n="common.explore">EXPLORE</a>
                     <a href="https://portfolio-ai-assistant-pied.vercel.app" class="btn btn-outline-primary btn-sm mt-3" target="_blank" rel="noopener noreferrer" data-i18n="common.livedemo">LIVE DEMO</a>
@@ -50,14 +49,10 @@
                     <div class="d-flex flex-column-reverse flex-md-row align-items-md-center gap-3">
                         <div class="flex-grow-1 w-100">
                             <div class="d-flex align-items-center flex-wrap gap-2 mb-2">
-                                <h4 class="fw-bold mb-0" data-i18n="projects.project1.title">AI-Powered Job Search Automation</h4>
+                                <h4 class="fw-bold mb-0" data-i18n="projects.project1.title">AI Job Tracker — South Korea</h4>
                                 <span class="status-badge status-badge--personal mb-0"><i class="bi bi-person"></i><span data-i18n="projects.origin.personal">Personal Project</span></span>
                             </div>
-                            <p class="text-muted mb-3" data-i18n="projects.project1.description">
-                                Python pipeline that integrates external APIs, uses an LLM to evaluate and score information
-                                in a structured way, stores historical results, and presents them in an interactive dashboard
-                                with automatic notifications.
-                            </p>
+                            <p class="text-muted mb-3" data-i18n="projects.project1.description">Daily pipeline that pulls Korean tech job listings from 2 official APIs, processes only new listings to cut cost, and turns them into reproducible LLM match scores with a deterministic scoring engine. Results are stored historically, sent through Telegram notifications and shown in a hiring-trends dashboard; scheduled with GitHub Actions.</p>
                         </div>
                         <div class="flex-shrink-0 d-flex justify-content-center">
                             <img src="~/img/logo - job_tracker_korea.jpeg" alt="Job Tracker Korea" class="avatar-logo avatar-logo--large">
@@ -70,6 +65,8 @@
                         <span class="tech-pill"><i class="devicon-streamlit-plain"></i> Streamlit</span>
                         <span class="tech-pill">Data Pipelines</span>
                         <span class="tech-pill">Telegram Bot API</span>
+                        <span class="tech-pill">SQL</span>
+                        <span class="tech-pill"><i class="devicon-githubactions-plain"></i> GitHub Actions</span>
                     </div>
                     <a href="https://github.com/moliiner/job_tracker_korea" class="btn btn-outline-primary btn-sm mt-3" target="_blank" rel="noopener noreferrer" data-i18n="common.explore">EXPLORE</a>
 
@@ -113,18 +110,19 @@
                         <h4 class="fw-bold mb-0" data-i18n="projects.project6.title">Seoul Rental Price Analysis &amp; Modeling</h4>
                         <span class="status-badge status-badge--personal mb-0"><i class="bi bi-person"></i><span data-i18n="projects.origin.personal">Personal Project</span></span>
                     </div>
-                    <p class="text-muted mb-3" data-i18n="projects.project6.description">
-                        End-to-end data science project on 387,000+ Seoul rental contracts (2022–2025) that models Jeonse and Wolse prices separately, comparing 40+ models under a strict temporal split, with a quality-adjusted price index, conformal prediction intervals, and a Streamlit app.
-                    </p>
+                    <p class="text-muted mb-3" data-i18n="projects.project6.description">End-to-end project on 387,326 Seoul rental contracts (2022–2025), documenting every dropped row (96.8% retained). It models Jeonse and Wolse prices separately, comparing 42 models on a leakage-safe temporal split (Jeonse error 27.3% → 14.1% WAPE), with a quality-adjusted price index (+42.6% raw vs. +4.0% adjusted), conformal prediction intervals and a Streamlit app. Structured as a 21-module Python package with a 198-test pytest suite and CI.</p>
                     <div class="tech-pills">
                         <span class="tech-pill"><i class="devicon-python-plain"></i> Python</span>
+                        <span class="tech-pill"><i class="devicon-pandas-plain"></i> pandas</span>
                         <span class="tech-pill"><i class="devicon-scikitlearn-plain"></i> scikit-learn</span>
+                        <span class="tech-pill">statsmodels</span>
                         <span class="tech-pill"><i class="devicon-jupyter-plain"></i> Jupyter</span>
                         <span class="tech-pill">Machine Learning</span>
                         <span class="tech-pill">Time Series (ARIMA / ETS)</span>
                         <span class="tech-pill">Conformal Prediction</span>
                         <span class="tech-pill"><i class="devicon-streamlit-plain"></i> Streamlit</span>
                         <span class="tech-pill"><i class="devicon-pytest-plain"></i> pytest</span>
+                        <span class="tech-pill"><i class="devicon-githubactions-plain"></i> GitHub Actions</span>
                     </div>
                     <a href="https://github.com/moliiner/rent_analysis_seoul" class="btn btn-outline-primary btn-sm mt-3" target="_blank" rel="noopener noreferrer" data-i18n="common.explore">EXPLORE</a>
 
@@ -161,12 +159,10 @@
             <div class="card">
                 <div class="card-body pb-4">
                     <div class="d-flex align-items-center flex-wrap gap-2 mb-2">
-                        <h4 class="fw-bold mb-0" data-i18n="projects.project7.title">Seoul Air Quality Analysis 2015–2025</h4>
+                        <h4 class="fw-bold mb-0" data-i18n="projects.project7.title">Seoul Air Quality Analysis &amp; Forecast (2015–2025)</h4>
                         <span class="status-badge status-badge--personal mb-0"><i class="bi bi-person"></i><span data-i18n="projects.origin.personal">Personal Project</span></span>
                     </div>
-                    <p class="text-muted mb-3" data-i18n="projects.project7.description">
-                        End-to-end analysis of ten years of hourly air-quality readings from Seoul's 25 monitoring stations: weather-normalised trends, population-weighted exposure, a 1–3 day PM2.5 forecast 40% more accurate than persistence, and a 2026–2028 outlook, presented in a Streamlit dashboard.
-                    </p>
+                    <p class="text-muted mb-3" data-i18n="projects.project7.description">End-to-end analysis of 11 years of hourly readings (6 pollutants) from Seoul's 25 monitoring stations, validated against official AirKorea statistics (86.4% of 66 station-year means matched exactly). Weather-normalised trends (PM2.5 −3.53%/year, 95% CI −4.54% to −2.52%), population-weighted exposure, a 1–3 day PM2.5 forecast (gradient boosting, conformal intervals) that cuts error by 40% vs. persistence, and a 2026–2028 outlook, in a Streamlit dashboard. CI checks every published figure.</p>
                     <div class="tech-pills">
                         <span class="tech-pill"><i class="devicon-python-plain"></i> Python</span>
                         <span class="tech-pill"><i class="devicon-pandas-plain"></i> pandas</span>
@@ -176,6 +172,8 @@
                         <span class="tech-pill"><i class="devicon-matplotlib-plain"></i> Matplotlib</span>
                         <span class="tech-pill">Forecasting</span>
                         <span class="tech-pill"><i class="devicon-streamlit-plain"></i> Streamlit</span>
+                        <span class="tech-pill"><i class="devicon-pytest-plain"></i> pytest</span>
+                        <span class="tech-pill">CI</span>
                     </div>
                     <a href="https://github.com/moliiner/air_pollution_analysis_seoul" class="btn btn-outline-primary btn-sm mt-3" target="_blank" rel="noopener noreferrer" data-i18n="common.explore">EXPLORE</a>
 
@@ -194,13 +192,9 @@
                         <h4 class="fw-bold mb-0" data-i18n="projects.project2.title">Product Format Management Tool</h4>
                         <span class="status-badge mb-0"><i class="bi bi-briefcase"></i><span data-i18n="projects.origin.work">STN Cerámica</span></span>
                     </div>
-                    <p class="text-muted mb-3" data-i18n="projects.project2.description">
-                        Internal .NET application with role-based access control that securely manages the critical
-                        master data of 2,200+ product formats and 200,000 SKUs, with full change auditing and Active
-                        Directory integration for per-format image management.
-                    </p>
+                    <p class="text-muted mb-3" data-i18n="projects.project2.description">Internal .NET + SQL Server master-data application shared by the ERP and WMS. It replaced record-by-record edits with bulk updates across 200,000+ SKUs and 2,200 product formats, cutting manual update errors, and is secured with role-based access control, a full audit log and Active Directory-integrated image storage.</p>
                     <div class="tech-pills">
-                        <span class="tech-pill"><i class="devicon-csharp-plain"></i> C#</span>
+                        <span class="tech-pill"><i class="devicon-visualbasic-plain"></i> VB.NET</span>
                         <span class="tech-pill"><i class="devicon-dotnetcore-plain"></i> .NET</span>
                         <span class="tech-pill"><i class="devicon-microsoftsqlserver-plain"></i> SQL Server</span>
                         <span class="tech-pill">Active Directory</span>
@@ -215,11 +209,7 @@
                         <h4 class="fw-bold mb-0" data-i18n="projects.project3.title">ERP–WMS Load-Date Synchronization System</h4>
                         <span class="status-badge mb-0"><i class="bi bi-briefcase"></i><span data-i18n="projects.origin.work">STN Cerámica</span></span>
                     </div>
-                    <p class="text-muted mb-3" data-i18n="projects.project3.description">
-                        SQL Server integration layer (triggers + stored procedures) that syncs load-date changes in
-                        real time between an external carrier app and the ERP, removing manual coordination for
-                        ~1,000 daily goods movements, with automatic alerts on discrepancies.
-                    </p>
+                    <p class="text-muted mb-3" data-i18n="projects.project3.description">SQL Server integration layer (triggers + stored procedures) that syncs load-date changes in real time between a driver mobile app and the ERP for ~1,000 daily freight movements, removing manual coordination, with automatic alerts on data discrepancies.</p>
                     <div class="tech-pills">
                         <span class="tech-pill"><i class="devicon-microsoftsqlserver-plain"></i> SQL Server</span>
                         <span class="tech-pill">T-SQL</span>
@@ -232,18 +222,14 @@
             <div class="card">
                 <div class="card-body pb-4">
                     <div class="d-flex align-items-center flex-wrap gap-2 mb-2">
-                        <h4 class="fw-bold mb-0" data-i18n="projects.project4.title">Automated Report Upload to AWS Wasabi</h4>
+                        <h4 class="fw-bold mb-0" data-i18n="projects.project4.title">Automated PDF Upload Service (S3-Compatible Storage)</h4>
                         <span class="status-badge mb-0"><i class="bi bi-briefcase"></i><span data-i18n="projects.origin.work">STN Cerámica</span></span>
                     </div>
-                    <p class="text-muted mb-3" data-i18n="projects.project4.description">
-                        VB.NET application integrated with SQL Server and AWS Wasabi (S3) that automates the periodic
-                        detection, upload, and status tracking of PDF reports, with error handling, retries, and
-                        forced manual execution.
-                    </p>
+                    <p class="text-muted mb-3" data-i18n="projects.project4.description">VB.NET background service that detects each new dispatch PDF, uploads it via the S3 API to Wasabi (S3-compatible storage) and logs every upload in SQL Server, using async/await, CancellationToken and error-specific retries, with forced manual execution.</p>
                     <div class="tech-pills">
                         <span class="tech-pill"><i class="devicon-visualbasic-plain"></i> VB.NET</span>
                         <span class="tech-pill"><i class="devicon-microsoftsqlserver-plain"></i> SQL Server</span>
-                        <span class="tech-pill"><i class="devicon-amazonwebservices-plain"></i> AWS S3 / Wasabi</span>
+                        <span class="tech-pill">S3 API / Wasabi</span>
                         <span class="tech-pill">Async/Await</span>
                         <span class="tech-pill">CancellationToken</span>
                     </div>
@@ -256,17 +242,13 @@
                         <h4 class="fw-bold mb-0" data-i18n="projects.project5.title">Regulatory Document Automation — DeCA Compliance</h4>
                         <span class="status-badge mb-0"><i class="bi bi-briefcase"></i><span data-i18n="projects.origin.work">STN Cerámica</span></span>
                     </div>
-                    <p class="text-muted mb-3" data-i18n="projects.project5.description">
-                        VB.NET / .NET Framework console application that automates the generation and publication of regulatory
-                        DeCA delivery notes, detecting pending items in SQL Server, generating PDFs with Crystal Reports,
-                        uploading them automatically to AWS Wasabi S3, and applying retry logic with status tracking.
-                    </p>
+                    <p class="text-muted mb-3" data-i18n="projects.project5.description">Unattended VB.NET / .NET Framework batch application for regulatory DeCA delivery notes: SQL status workflow, PDFs generated with Crystal Reports and validated before release, upload via the AWS SDK with SHA-256-hashed file names, and automatic recovery, achieving 100% delivery.</p>
                     <div class="tech-pills">
                         <span class="tech-pill"><i class="devicon-visualbasic-plain"></i> VB.NET</span>
                         <span class="tech-pill"><i class="devicon-dotnetcore-plain"></i> .NET Framework</span>
                         <span class="tech-pill"><i class="devicon-microsoftsqlserver-plain"></i> SQL Server</span>
                         <span class="tech-pill">Crystal Reports</span>
-                        <span class="tech-pill"><i class="devicon-amazonwebservices-plain"></i> AWS S3 / Wasabi</span>
+                        <span class="tech-pill">S3 API / Wasabi</span>
                         <span class="tech-pill">AWS SDK for .NET</span>
                     </div>
                 </div>
@@ -284,13 +266,14 @@
                         <span class="status-badge mb-0"><i class="bi bi-briefcase"></i><span data-i18n="projects.origin.work">STN Cerámica</span></span>
                     </div>
                     <ul class="list-unstyled soft-skills-list mb-3">
-                        <li><strong>• <span data-i18n="projects.contributions.li1">Resolution of 1,000+ production incidents in SQL Server and Microsoft Dynamics 365 through agile triage</span></strong></li>
-                        <li><strong>• <span data-i18n="projects.contributions.li2">Secure storage architecture on AWS Wasabi with SHA-256 hashing</span></strong></li>
-                        <li><strong>• <span data-i18n="projects.contributions.li3">Recurring report generation with SQL Server Management Studio and Crystal Reports</span></strong></li>
+                        <li><strong>• <span data-i18n="projects.contributions.li1">Day-to-day work on Microsoft Dynamics 365 ERP and Manhattan SCALE WMS, including root-cause analysis of data issues</span></strong></li>
+                        <li><strong>• <span data-i18n="projects.contributions.li2">Secure document storage on Wasabi (S3-compatible) with SHA-256-hashed file names</span></strong></li>
+                        <li><strong>• <span data-i18n="projects.contributions.li3">Recurring operational reports for logistics, production and management with SQL Server and Crystal Reports</span></strong></li>
                     </ul>
                     <div class="tech-pills">
                         <span class="tech-pill">Microsoft Dynamics 365</span>
-                        <span class="tech-pill"><i class="devicon-amazonwebservices-plain"></i> AWS</span>
+                        <span class="tech-pill">Manhattan SCALE WMS</span>
+                        <span class="tech-pill">Wasabi (S3)</span>
                         <span class="tech-pill">Crystal Reports</span>
                         <span class="tech-pill">SSMS</span>
                     </div>
@@ -335,7 +318,7 @@
                         </div>
                         <div class="mb-0">
                             <img src="~/img/kr.jpg" alt="Korean" class="language-flag mb-2">
-                            <h4 class="skill-label" data-i18n="projects.korean.label">CONVERSATIONAL</h4>
+                            <h4 class="skill-label" data-i18n="projects.korean.label">BASIC CONVERSATIONAL (STUDYING FOR TOPIK)</h4>
                         </div>
                     </div>
                 </div>
@@ -349,7 +332,7 @@
                         <li><strong>• <span data-i18n="projects.soft.problemSolving">PROBLEM SOLVING</span></strong></li>
                         <li><strong>• <span data-i18n="projects.soft.logicalThinking">LOGICAL THINKING</span></strong></li>
                         <li><strong>• <span data-i18n="projects.soft.taskOrganization">TASK ORGANIZATION</span></strong></li>
-                        <li><strong>• <span data-i18n="projects.soft.triage">INCIDENT TRIAGE & ROOT-CAUSE ANALYSIS</span></strong></li>
+                        <li><strong>• <span data-i18n="projects.soft.triage">ROOT-CAUSE ANALYSIS</span></strong></li>
                         <li><strong>• <span data-i18n="projects.soft.dataCleaning">DATA CLEANING</span></strong></li>
                         <li><strong>• <span data-i18n="projects.soft.teamwork">TEAMWORK</span></strong></li>
                         <li><strong>• <span data-i18n="projects.soft.continuousLearning">CONTINUOUS LEARNING</span></strong></li>

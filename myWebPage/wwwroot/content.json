@@ -74,6 +74,22 @@
   ],
   "projects": [
     {
+      "name": "AI Portfolio Assistant (portfolio-ai-assistant)",
+      "description": "Embeddable AI chatbot for portfolio websites, built with TypeScript and the Claude API. It answers visitors' questions about the owner's experience, projects and skills using only the portfolio's own content, in English, Spanish or Korean, with streamed replies (median time to first token about 0.5 s). It is the assistant running on this very website.",
+      "stack": ["TypeScript", "Node.js", "Claude API", "Vercel", "Vite", "Vitest", "Zod", "Server-Sent Events", "Shadow DOM", "Upstash Redis"],
+      "role": "Personal project: design, development and deployment.",
+      "highlights": [
+        "Dependency-free widget of about 10 KB gzip, isolated in a Shadow DOM so it cannot break the host page's styles.",
+        "Serverless backend on Vercel with per-site CORS, rate limiting and prompt caching to keep costs low.",
+        "The whole portfolio fits in the model's context (no RAG), which makes 'I don't know' answers reliable instead of inventing facts.",
+        "200+ unit tests and an evaluation suite that checks accuracy, language and refusal of off-topic or prompt-injection questions."
+      ],
+      "links": [
+        { "label": "Source code", "url": "https://github.com/moliiner/portfolio-ai-assistant" },
+        { "label": "Live demo", "url": "https://portfolio-ai-assistant-pied.vercel.app" }
+      ]
+    },
+    {
       "name": "AI-Powered Job Search Automation (job_tracker_korea)",
       "description": "Python pipeline that integrates external APIs, uses an LLM to evaluate and score information in a structured way, stores historical results, and presents them in an interactive dashboard with automatic notifications.",
       "stack": ["Python", "REST APIs", "LLM Integration", "Streamlit", "Data Pipelines", "Telegram Bot API"],
@@ -129,7 +145,7 @@
     }
   ],
   "skills": [
-    { "category": "Programming languages", "items": ["Python", "SQL", "T-SQL", "C#", "VB.NET", "Java"] },
+    { "category": "Programming languages", "items": ["Python", "SQL", "T-SQL", "C#", "VB.NET", "Java", "TypeScript"] },
     {
       "category": "Data analysis & machine learning",
       "items": [
@@ -159,7 +175,7 @@
     },
     {
       "category": "Cloud & integrations",
-      "items": ["AWS", "AWS Cognito", "AWS S3 / Wasabi", "AWS SDK for .NET", "Active Directory", "Telegram Bot API"]
+      "items": ["AWS", "AWS Cognito", "AWS S3 / Wasabi", "AWS SDK for .NET", "Active Directory", "Telegram Bot API", "Claude API", "Vercel"]
     },
     {
       "category": "Soft skills",
@@ -196,7 +212,7 @@
     },
     {
       "question": "When did you build your projects?",
-      "answer": "The dates and full commit history of my personal projects (job_tracker_korea, rent_analysis_seoul and air_pollution_analysis_seoul) are visible on my GitHub: https://github.com/moliiner. The work projects were built at STN Cerámica between September 2024 and October 2026."
+      "answer": "The dates and full commit history of my personal projects (portfolio-ai-assistant, job_tracker_korea, rent_analysis_seoul and air_pollution_analysis_seoul) are visible on my GitHub: https://github.com/moliiner. The work projects were built at STN Cerámica between September 2024 and October 2026."
     },
     {
       "question": "Do you have a driving license?",
